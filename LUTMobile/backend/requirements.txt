@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+boto3
+sqlalchemy
+databases[asyncpg]
+psycopg2-binary
+pydantic
+alembic
